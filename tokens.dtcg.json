@@ -1,0 +1,37 @@
+{
+  "color": {
+    "primary":   { "$type": "color", "$value": "#B58A58" },
+    "secondary": { "$type": "color", "$value": "#C08081" },
+    "accent":    { "$type": "color", "$value": "#A97142" },
+    "text":      { "$type": "color", "$value": "#3A2A20" },
+    "textAlt":   { "$type": "color", "$value": "#180E09" },
+    "bg":        { "$type": "color", "$value": "#F2EEE7" },
+    "card":      { "$type": "color", "$value": "#F7F4EF" },
+    "border":    { "$type": "color", "$value": "#BDC1B5" },
+    "white":     { "$type": "color", "$value": "#FFFFFF" },
+    "black":     { "$type": "color", "$value": "#000000" }
+  },
+  "radius": {
+    "md": { "$type": "dimension", "$value": "12px" },
+    "sm": { "$type": "dimension", "$value": "8px" }
+  },
+  "shadow": {
+    "elev1": {
+      "$type": "shadow",
+      "$value": { "inset": false, "color": "#00000014", "offsetX": "0px", "offsetY": "8px", "blur": "30px", "spread": "0px" }
+    }
+  },
+  "typography": {
+    "h1": { "$type": "typography", "$value": { "fontFamily": "Playfair Display", "fontWeight": "600", "fontSize": "61px", "lineHeight": "1.2" } },
+    "h2": { "$type": "typography", "$value": { "fontFamily": "Playfair Display", "fontWeight": "600", "fontSize": "49px", "lineHeight": "1.2" } },
+    "h3": { "$type": "typography", "$value": { "fontFamily": "Playfair Display", "fontWeight": "600", "fontSize": "39px", "lineHeight": "1.2" } },
+    "h4": { "$type": "typography", "$value": { "fontFamily": "Playfair Display", "fontWeight": "600", "fontSize": "31px", "lineHeight": "1.3" } },
+    "h5": { "$type": "typography", "$value": { "fontFamily": "Playfair Display", "fontWeight": "600", "fontSize": "25px", "lineHeight": "1.3" } },
+    "h6": { "$type": "typography", "$value": { "fontFamily": "Playfair Display", "fontWeight": "600", "fontSize": "20px", "lineHeight": "1.3" } },
+    "body": { "$type": "typography", "$value": { "fontFamily": "Lato", "fontWeight": "400", "fontSize": "16px", "lineHeight": "1.5" } },
+    "small": { "$type": "typography", "$value": { "fontFamily": "Lato", "fontWeight": "400", "fontSize": "13px", "lineHeight": "1.5" } }
+  },
+  "grid": {
+    "desktop-1920": { "$type": "grid", "$value": { "columnCount": 12, "columnGap": "20px", "columnMargin": "120px" } }
+  }
+}
